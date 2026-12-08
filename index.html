@@ -82,6 +82,7 @@
 
   <main id="main" tabindex="-1">
     <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero__top">
       <div class="term">
         <p class="term__bar" aria-hidden="true"><span class="term__prompt">$</span> whoami<span class="caret"></span></p>
         <dl class="kv">
@@ -89,7 +90,14 @@
           <div><dt>location</dt><dd>Kerala, India</dd></div>
           <div><dt>focus</dt><dd>Full-stack development · Cloud &amp; DevOps · AI-assisted engineering</dd></div>
           <div><dt>studying</dt><dd>Master of Computer Applications, IGNOU (2023 – Present)</dd></div>
+          <div><dt>interests</dt><dd>Reading · History · Mathematics · Chess · Cricket · Badminton</dd></div>
         </dl>
+      </div>
+
+      <figure class="term portrait">
+        <p class="term__bar" aria-hidden="true"><span class="term__prompt">$</span> open ash.jpg</p>
+        <img src="assets/img/profile-480.jpg" srcset="assets/img/profile-480.jpg 480w, assets/img/profile-960.jpg 960w" sizes="(min-width: 48em) 22rem, calc(100vw - 2rem)" width="480" height="439" alt="Ashique T at his laptop" decoding="async">
+      </figure>
       </div>
 
       <h1 id="hero-title">Full-stack engineer building software for <span class="tok" data-industry="insurance">insurance</span>, <span class="tok" data-industry="insurance">reinsurance</span>, <span class="tok" data-industry="education">education</span>, <span class="tok" data-industry="healthcare">healthcare</span> and <span class="tok" data-industry="logistics">logistics</span>.</h1>
@@ -122,7 +130,7 @@
       <div class="prose gutter" data-reveal>
         <p>I’m a software engineer based in Kerala, India. Over the last <span data-years-since="2020-04">6</span>+ years I’ve designed, led and delivered applications across insurance, reinsurance, education, healthcare and logistics — which has taught me to pick up a new domain quickly and turn it into efficient, user-friendly software.</p>
         <p>At Allianz Technology I’m a Senior Software Engineer in the Allianz Re (reinsurance) team, building the Large Loss Database and the Security Vetting Tool (SVT2). Earlier I worked on primary insurance applications — First Notice of Loss, self-service property and survey building.</p>
-        <p>I deploy to Azure Kubernetes Service with Docker, Helm and Jenkins CI/CD, and I apply AI — Claude and RAG with hybrid search — to engineering productivity and product features. I’m also pursuing a Master of Computer Applications at Indira Gandhi National Open University (IGNOU).</p>
+        <p>I deploy to Azure Kubernetes Service with Docker, Helm and Jenkins CI/CD, and I apply AI — Claude and RAG with hybrid search — to engineering productivity and product features. Outside work I enjoy reading, history, mathematics, chess, cricket and badminton. I’m also pursuing a Master of Computer Applications at Indira Gandhi National Open University (IGNOU).</p>
       </div>
     </section>
 
@@ -289,96 +297,94 @@
 
     <section id="skills" class="section" aria-labelledby="skills-title">
       <h2 id="skills-title" class="sec-title">Skills</h2>
-      <div class="conf" data-reveal>
-        <dl class="conf__list gutter">
-          <div class="conf__row">
-            <dt>Languages</dt>
-            <dd><ul class="vals">
-              <li>Java</li>
-              <li>JavaScript</li>
-              <li>HTML</li>
-              <li>CSS</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>Frameworks</dt>
-            <dd><ul class="vals">
-              <li>Angular 21</li>
-              <li>Spring Boot</li>
-              <li>Java EE</li>
-              <li>Apache POI</li>
-              <li>Node.js</li>
-              <li>React</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>Cloud &amp; DevOps</dt>
-            <dd><ul class="vals">
-              <li>Azure Kubernetes Service (AKS)</li>
-              <li>Kubernetes</li>
-              <li>Docker</li>
-              <li>Helm</li>
-              <li>Jenkins</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>Testing &amp; quality</dt>
-            <dd><ul class="vals">
-              <li>Playwright</li>
-              <li>JUnit</li>
-              <li>Jasmine</li>
-              <li>Karma</li>
-              <li>SonarQube</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>Databases &amp; storage</dt>
-            <dd><ul class="vals">
-              <li>PostgreSQL</li>
-              <li>Flyway</li>
-              <li>MySQL</li>
-              <li>MongoDB</li>
-              <li>Redis</li>
-              <li>Azure Blob Storage</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>Security</dt>
-            <dd><ul class="vals">
-              <li>Vulnerability remediation</li>
-              <li>Wiz</li>
-              <li>Dependabot</li>
-              <li>AI security scanning</li>
-              <li>Keycloak</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>AI &amp; architecture</dt>
-            <dd><ul class="vals">
-              <li>Claude</li>
-              <li>MCP</li>
-              <li>RAG</li>
-              <li>Hybrid search</li>
-              <li>Embeddings</li>
-              <li>Azure AI Search</li>
-              <li>Elasticsearch</li>
-              <li>pgvector</li>
-              <li>BM25</li>
-              <li>REST APIs</li>
-              <li>Microservices</li>
-            </ul></dd>
-          </div>
-          <div class="conf__row">
-            <dt>Tools &amp; practice</dt>
-            <dd><ul class="vals">
-              <li>Git</li>
-              <li>GitHub</li>
-              <li>Jira</li>
-              <li>Confluence</li>
-              <li>Agile/Scrum</li>
-            </ul></dd>
-          </div>
-        </dl>
+      <div class="toolbox" data-reveal>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Languages</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--openjdk" title="Java"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Java</span></li>
+            <li class="tool tool--javascript" title="JavaScript"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">JavaScript</span></li>
+            <li class="tool tool--html5" title="HTML"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">HTML</span></li>
+            <li class="tool tool--css" title="CSS"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">CSS</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Frameworks</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--angular" title="Angular 21"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Angular 21</span></li>
+            <li class="tool tool--springboot" title="Spring Boot"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Spring Boot</span></li>
+            <li class="tool tool--g-coffee" title="Java EE"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Java EE</span></li>
+            <li class="tool tool--g-sheet" title="Apache POI"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Apache POI</span></li>
+            <li class="tool tool--nodedotjs" title="Node.js"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Node.js</span></li>
+            <li class="tool tool--react" title="React"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">React</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Cloud &amp; DevOps</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--g-cloud" title="Azure Kubernetes Service (AKS)"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Azure Kubernetes Service (AKS)</span></li>
+            <li class="tool tool--kubernetes" title="Kubernetes"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Kubernetes</span></li>
+            <li class="tool tool--docker" title="Docker"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Docker</span></li>
+            <li class="tool tool--helm" title="Helm"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Helm</span></li>
+            <li class="tool tool--jenkins" title="Jenkins"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Jenkins</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Testing &amp; quality</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--g-flask" title="Playwright"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Playwright</span></li>
+            <li class="tool tool--junit5" title="JUnit"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">JUnit</span></li>
+            <li class="tool tool--jasmine" title="Jasmine"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Jasmine</span></li>
+            <li class="tool tool--g-check" title="Karma"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Karma</span></li>
+            <li class="tool tool--sonarqubeserver" title="SonarQube"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">SonarQube</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Databases &amp; storage</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--postgresql" title="PostgreSQL"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">PostgreSQL</span></li>
+            <li class="tool tool--flyway" title="Flyway"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Flyway</span></li>
+            <li class="tool tool--mysql" title="MySQL"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">MySQL</span></li>
+            <li class="tool tool--mongodb" title="MongoDB"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">MongoDB</span></li>
+            <li class="tool tool--redis" title="Redis"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Redis</span></li>
+            <li class="tool tool--g-database" title="Azure Blob Storage"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Azure Blob Storage</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Security</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--g-shield" title="Vulnerability remediation"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Vulnerability remediation</span></li>
+            <li class="tool tool--g-shield" title="Wiz"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Wiz</span></li>
+            <li class="tool tool--dependabot" title="Dependabot"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Dependabot</span></li>
+            <li class="tool tool--g-shield" title="AI security scanning"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">AI security scanning</span></li>
+            <li class="tool tool--keycloak" title="Keycloak"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Keycloak</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">AI &amp; architecture</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--claude" title="Claude"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Claude</span></li>
+            <li class="tool tool--g-plug" title="MCP"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">MCP</span></li>
+            <li class="tool tool--g-search" title="RAG"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">RAG</span></li>
+            <li class="tool tool--g-search" title="Hybrid search"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Hybrid search</span></li>
+            <li class="tool tool--g-search" title="Embeddings"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Embeddings</span></li>
+            <li class="tool tool--g-search" title="Azure AI Search"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Azure AI Search</span></li>
+            <li class="tool tool--elasticsearch" title="Elasticsearch"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Elasticsearch</span></li>
+            <li class="tool tool--g-database" title="pgvector"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">pgvector</span></li>
+            <li class="tool tool--g-search" title="BM25"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">BM25</span></li>
+            <li class="tool tool--g-arrows" title="REST APIs"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">REST APIs</span></li>
+            <li class="tool tool--g-layers" title="Microservices"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Microservices</span></li>
+          </ul>
+        </div>
+        <div class="toolbox__group">
+          <h3 class="toolbox__title">Tools &amp; practice</h3>
+          <ul class="toolbox__list">
+            <li class="tool tool--git" title="Git"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Git</span></li>
+            <li class="tool tool--github" title="GitHub"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">GitHub</span></li>
+            <li class="tool tool--jira" title="Jira"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Jira</span></li>
+            <li class="tool tool--confluence" title="Confluence"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Confluence</span></li>
+            <li class="tool tool--g-refresh" title="Agile/Scrum"><span class="tool__ico" aria-hidden="true"></span><span class="tool__name">Agile/Scrum</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
